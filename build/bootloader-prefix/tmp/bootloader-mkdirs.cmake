@@ -6,8 +6,8 @@ cmake_minimum_required(VERSION 3.5)
 # If CMAKE_DISABLE_SOURCE_CHANGES is set to true and the source directory is an
 # existing directory in our source tree, calling file(MAKE_DIRECTORY) on it
 # would cause a fatal error, even though it would be a no-op.
-if(NOT EXISTS "C:/Users/pablo/OneDrive/Documents/IDF/esp-idf-v5.3.2/components/bootloader/subproject")
-  file(MAKE_DIRECTORY "C:/Users/pablo/OneDrive/Documents/IDF/esp-idf-v5.3.2/components/bootloader/subproject")
+if(NOT EXISTS "C:/Users/pablo/OneDrive/Documents/IDF/esp-idf-v5.5.1/components/bootloader/subproject")
+  file(MAKE_DIRECTORY "C:/Users/pablo/OneDrive/Documents/IDF/esp-idf-v5.5.1/components/bootloader/subproject")
 endif()
 file(MAKE_DIRECTORY
   "C:/Users/pablo/eclipse-workspace/Munitest/build/bootloader"

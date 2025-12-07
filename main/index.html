@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Stepper Control</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/script.js"></script>
+</head>
+<body>
+
+<h1>Control de Motor A4988</h1>
+<div class="container">
+
+    <div class="section">
+        <p class="label">Posición actual:</p>
+        <p class="value" id="pos">0</p>
+    </div>
+
+    <div class="section">
+        <p class="label">Mover pasos:</p>
+        <input type="number" id="steps" value="200">
+        <button onclick="move()">Mover</button>
+    </div>
+
+    <div class="section">
+        <button class="btn3" onclick="calibrate()">Establecer 0</button>
+    </div>
+
+    <div class="section">
+        <p class="label">Ir a posición absoluta:</p>
+        <input type="number" id="goto_pos" value="0">
+        <button onclick="gotoPos()">Ir</button>
+    </div>
+
+</div>
+
+</body>
+</html>
